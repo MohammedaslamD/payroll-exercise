@@ -42,8 +42,9 @@ echo -e "${BOLD}=== Part 3: HR Payroll — Verification ===${NC}"
 echo ""
 
 echo "[ total-payroll ] Sum of all salaries"
+EXPECTED="1724000"
 ACTUAL=$(./payroll.sh total-payroll 2>&1)
-check "total-payroll" "$ACTUAL" "$ACTUAL"
+check "total-payroll" "$EXPECTED" "$ACTUAL"
 
 echo "[ dept-payroll ] Salary subtotal per department"
 EXPECTED="Engineering 523000"
@@ -56,12 +57,13 @@ ACTUAL=$(./payroll.sh bonus-calc 2>&1)
 check "bonus-calc" "$EXPECTED" "$ACTUAL"
 
 echo "[ generate-report ] Summary written to payroll-report.txt"
-./payroll.sh generate-report 2>&1
+OUTPUT=$(./payroll.sh generate-report 2>&1)
 if [ -f payroll-report.txt ]; then
     echo -e "  ${GREEN}✓ PASS${NC} — generate-report"
     ((PASS++))
 else
     echo -e "  ${RED}✗ FAIL${NC} — generate-report (payroll-report.txt not found)"
+    echo -e "    ${BOLD}Output:${NC} $OUTPUT"
     ((FAIL++))
 fi
 
