@@ -1,0 +1,16 @@
+=== PAYROLL REPORT ===
+Report Date: 2026-03-13 04:48:43
+
+Employee Summary:
+  Total Employees: 21
+  Active: 18
+  Inactive: 3
+
+Total Payroll: $1724000
+
+Department Salary Breakdown:
+  Engineering: $523000
+  Finance: $361000
+  HR: $282000
+  Marketing: $306000
+  Operations: $252000

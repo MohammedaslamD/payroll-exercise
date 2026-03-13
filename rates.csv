@@ -1,0 +1,6 @@
+department,bonus_rate,tax_rate
+Engineering,0.15,0.30
+Finance,0.12,0.28
+HR,0.08,0.25
+Marketing,0.10,0.28
+Operations,0.10,0.25
